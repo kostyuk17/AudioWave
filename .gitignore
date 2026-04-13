@@ -1,0 +1,8 @@
+.vs/
+.idea/
+.vscode/
+*.log
+inc/config.local.php
+node_modules/
+.DS_Store
+Thumbs.db
